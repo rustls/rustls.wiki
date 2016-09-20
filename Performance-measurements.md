@@ -1,5 +1,7 @@
 # Performance measurements
 
+These are all from running `/target/release/examples/bench | ./admin/format-bench` inside a virtualbox debian VM running on a i5-6500 at 3.2GHz.  These figures are per core.
+
 ## Initial (2016-09-04)
 
 ciphersuite | direction | speed
