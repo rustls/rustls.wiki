@@ -232,3 +232,96 @@ ciphersuite / settings | speed
 `TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256` <br> server, server-auth, full | 637.47 handshake/s
 `TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256` <br> server, server-auth, sessionid | 25690.5 handshake/s
 `TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256` <br> server, server-auth, tickets | 23706.3 handshake/s
+
+## Periodic update (2017-05-10)
+Note that TLS1.3 resumption is slower than TLS1.2, but offers forward secrecy.
+
+ciphersuite | direction | speed
+---|---|---
+`TLS13_AES_128_GCM_SHA256` | recv | 2905.02 MB/s
+`TLS13_AES_128_GCM_SHA256` | send | 3193.26 MB/s
+`TLS13_AES_256_GCM_SHA384` | recv | 2343.55 MB/s
+`TLS13_AES_256_GCM_SHA384` | send | 2543.2 MB/s
+`TLS13_CHACHA20_POLY1305_SHA256` | recv | 1459.96 MB/s
+`TLS13_CHACHA20_POLY1305_SHA256` | send | 1532.25 MB/s
+`TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256` | recv | 2741.58 MB/s
+`TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256` | send | 2915.65 MB/s
+`TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384` | recv | 2101.82 MB/s
+`TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384` | send | 2270.57 MB/s
+`TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256` | recv | 1468.46 MB/s
+`TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256` | send | 1529.5 MB/s
+
+ciphersuite / settings | speed
+---|---
+`TLS13_AES_128_GCM_SHA256` <br> client, mutual-auth, full | 150.26 handshake/s
+`TLS13_AES_128_GCM_SHA256` <br> client, mutual-auth, sessionid | 150.11 handshake/s
+`TLS13_AES_128_GCM_SHA256` <br> client, mutual-auth, tickets | 8896.6 handshake/s
+`TLS13_AES_128_GCM_SHA256` <br> client, server-auth, full | 191.21 handshake/s
+`TLS13_AES_128_GCM_SHA256` <br> client, server-auth, sessionid | 191.67 handshake/s
+`TLS13_AES_128_GCM_SHA256` <br> client, server-auth, tickets | 9130.58 handshake/s
+`TLS13_AES_128_GCM_SHA256` <br> server, mutual-auth, full | 399.98 handshake/s
+`TLS13_AES_128_GCM_SHA256` <br> server, mutual-auth, sessionid | 398.87 handshake/s
+`TLS13_AES_128_GCM_SHA256` <br> server, mutual-auth, tickets | 6022.31 handshake/s
+`TLS13_AES_128_GCM_SHA256` <br> server, server-auth, full | 664.31 handshake/s
+`TLS13_AES_128_GCM_SHA256` <br> server, server-auth, sessionid | 665.69 handshake/s
+`TLS13_AES_128_GCM_SHA256` <br> server, server-auth, tickets | 6150.6 handshake/s
+`TLS13_AES_256_GCM_SHA384` <br> client, mutual-auth, full | 151.9 handshake/s
+`TLS13_AES_256_GCM_SHA384` <br> client, mutual-auth, sessionid | 150.4 handshake/s
+`TLS13_AES_256_GCM_SHA384` <br> client, mutual-auth, tickets | 7512.54 handshake/s
+`TLS13_AES_256_GCM_SHA384` <br> client, server-auth, full | 190.23 handshake/s
+`TLS13_AES_256_GCM_SHA384` <br> client, server-auth, sessionid | 189.34 handshake/s
+`TLS13_AES_256_GCM_SHA384` <br> client, server-auth, tickets | 7666.34 handshake/s
+`TLS13_AES_256_GCM_SHA384` <br> server, mutual-auth, full | 402.75 handshake/s
+`TLS13_AES_256_GCM_SHA384` <br> server, mutual-auth, sessionid | 397.15 handshake/s
+`TLS13_AES_256_GCM_SHA384` <br> server, mutual-auth, tickets | 5196.77 handshake/s
+`TLS13_AES_256_GCM_SHA384` <br> server, server-auth, full | 655.63 handshake/s
+`TLS13_AES_256_GCM_SHA384` <br> server, server-auth, sessionid | 652.07 handshake/s
+`TLS13_AES_256_GCM_SHA384` <br> server, server-auth, tickets | 5255.02 handshake/s
+`TLS13_CHACHA20_POLY1305_SHA256` <br> client, mutual-auth, full | 151.32 handshake/s
+`TLS13_CHACHA20_POLY1305_SHA256` <br> client, mutual-auth, sessionid | 150.39 handshake/s
+`TLS13_CHACHA20_POLY1305_SHA256` <br> client, mutual-auth, tickets | 8443.36 handshake/s
+`TLS13_CHACHA20_POLY1305_SHA256` <br> client, server-auth, full | 185.5 handshake/s
+`TLS13_CHACHA20_POLY1305_SHA256` <br> client, server-auth, sessionid | 189.89 handshake/s
+`TLS13_CHACHA20_POLY1305_SHA256` <br> client, server-auth, tickets | 8896.87 handshake/s
+`TLS13_CHACHA20_POLY1305_SHA256` <br> server, mutual-auth, full | 402.67 handshake/s
+`TLS13_CHACHA20_POLY1305_SHA256` <br> server, mutual-auth, sessionid | 398.68 handshake/s
+`TLS13_CHACHA20_POLY1305_SHA256` <br> server, mutual-auth, tickets | 5741.13 handshake/s
+`TLS13_CHACHA20_POLY1305_SHA256` <br> server, server-auth, full | 640.1 handshake/s
+`TLS13_CHACHA20_POLY1305_SHA256` <br> server, server-auth, sessionid | 656.99 handshake/s
+`TLS13_CHACHA20_POLY1305_SHA256` <br> server, server-auth, tickets | 5966.27 handshake/s
+`TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256` <br> client, mutual-auth, full | 150.6 handshake/s
+`TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256` <br> client, mutual-auth, sessionid | 25826.7 handshake/s
+`TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256` <br> client, mutual-auth, tickets | 15328.1 handshake/s
+`TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256` <br> client, server-auth, full | 188.88 handshake/s
+`TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256` <br> client, server-auth, sessionid | 27689.1 handshake/s
+`TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256` <br> client, server-auth, tickets | 26597.5 handshake/s
+`TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256` <br> server, mutual-auth, full | 398.24 handshake/s
+`TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256` <br> server, mutual-auth, sessionid | 28886.1 handshake/s
+`TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256` <br> server, mutual-auth, tickets | 14289.4 handshake/s
+`TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256` <br> server, server-auth, full | 667.39 handshake/s
+`TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256` <br> server, server-auth, sessionid | 30420.1 handshake/s
+`TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256` <br> server, server-auth, tickets | 27962.6 handshake/s
+`TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384` <br> client, mutual-auth, full | 151.49 handshake/s
+`TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384` <br> client, mutual-auth, sessionid | 22087.6 handshake/s
+`TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384` <br> client, mutual-auth, tickets | 15192.3 handshake/s
+`TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384` <br> client, server-auth, full | 172.49 handshake/s
+`TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384` <br> client, server-auth, sessionid | 23962.1 handshake/s
+`TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384` <br> client, server-auth, tickets | 23037.7 handshake/s
+`TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384` <br> server, mutual-auth, full | 401.77 handshake/s
+`TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384` <br> server, mutual-auth, sessionid | 24816.8 handshake/s
+`TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384` <br> server, mutual-auth, tickets | 14082.3 handshake/s
+`TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384` <br> server, server-auth, full | 618.49 handshake/s
+`TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384` <br> server, server-auth, sessionid | 25985.3 handshake/s
+`TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384` <br> server, server-auth, tickets | 24523.9 handshake/s
+`TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256` <br> client, mutual-auth, full | 145.41 handshake/s
+`TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256` <br> client, mutual-auth, sessionid | 21966.4 handshake/s
+`TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256` <br> client, mutual-auth, tickets | 13394 handshake/s
+`TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256` <br> client, server-auth, full | 190.19 handshake/s
+`TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256` <br> client, server-auth, sessionid | 17137.5 handshake/s
+`TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256` <br> client, server-auth, tickets | 23996.2 handshake/s
+`TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256` <br> server, mutual-auth, full | 387.15 handshake/s
+`TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256` <br> server, mutual-auth, sessionid | 23512.5 handshake/s
+`TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256` <br> server, mutual-auth, tickets | 12549.5 handshake/s
+`TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256` <br> server, server-auth, full | 671.77 handshake/s
+`TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256` <br> server, server-auth, sessionid | 20017.2 handshake/s
+`TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256` <br> server, server-auth, tickets | 25237.1 handshake/s
