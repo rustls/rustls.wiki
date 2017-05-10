@@ -14,7 +14,7 @@ ciphersuite | direction | speed
 `TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256` | send | 188.56 MB/s
 
 ciphersuite / settings | speed
----|---|---|---|---
+---|---
 `TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256` <br> client, mutual-auth, full | 420.95 handshake/s
 `TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256` <br> client, mutual-auth, resumed | 13474.7 handshake/s
 `TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256` <br> client, server-auth, full | 1333.04 handshake/s
@@ -53,7 +53,7 @@ ciphersuite | direction | speed
 
 
 ciphersuite / settings | speed
----|---|---|---|---
+---|---
 `TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256` <br> client, mutual-auth, full | 458.83 handshake/s
 `TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256` <br> client, mutual-auth, sessionid | 22131.8 handshake/s
 `TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256` <br> client, mutual-auth, tickets | 11612.1 handshake/s
@@ -103,7 +103,7 @@ ciphersuite | direction | speed
 `TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256` | send | 562.51 MB/s
 
 ciphersuite / settings | speed
----|---|---|---|---
+---|---
 `TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256` <br> client, mutual-auth, full | 432.66 handshake/s
 `TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256` <br> client, mutual-auth, sessionid | 15642.9 handshake/s
 `TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256` <br> client, mutual-auth, tickets | 8162.73 handshake/s
@@ -161,7 +161,7 @@ ciphersuite | direction | speed
 `TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256` | send | 1506.73 MB/s
 
 ciphersuite / settings | speed
----|---|---|---|---
+---|---
 `TLS13_AES_128_GCM_SHA256` <br> client, mutual-auth, full | 222.15 handshake/s
 `TLS13_AES_128_GCM_SHA256` <br> client, mutual-auth, sessionid | 226.23 handshake/s
 `TLS13_AES_128_GCM_SHA256` <br> client, mutual-auth, tickets | 9013.24 handshake/s
